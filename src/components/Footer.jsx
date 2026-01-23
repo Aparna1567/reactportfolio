@@ -15,15 +15,14 @@ export const Footer = () => {
   
   const socialLinks = [
     { icon: <Linkedin size={18} />, href: "https://linkedin.com/in/aparnak1567/", label: "LinkedIn" },
-    // { icon: <Instagram size={18} />, href: "https://instagram.com/dubbinut", label: "Instagram" },
-    // { icon: <Youtube size={18} />, href: "https://youtube.com/@codewithkinu", label: "YouTube" },
+
     { icon: <Github size={18} />, href: "https://github.com/Aparna1567/My-Projects", label: "GitHub" },
   ];
 
   const quickLinks = [
     { name: "Home", href: "#hero" },
     { name: "About", href: "#about" },
-    { name: "Work", href: "#work" },
+    { name: "Work", href: "#projects" },
     { name: "Contact", href: "#contact" },
   ];
 

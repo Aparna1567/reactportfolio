@@ -29,7 +29,7 @@ const skills = [
   // Frontend
   { name: "HTML5", level: 95, category: "frontend", icon: "html" },
   { name: "CSS3", level: 90, category: "frontend", icon: "css" },
-  { name: "SASS", level: 85, category: "frontend", icon: "sass" },
+  { name: "SASS/SCSS", level: 85, category: "frontend", icon: "sass" },
   { name: "JavaScript", level: 90, category: "frontend", icon: "javascript" },
   { name: "TypeScript", level: 90, category: "frontend", icon: "typescript" },
   { name: "React", level: 90, category: "frontend", icon: "react" },
@@ -43,6 +43,8 @@ const skills = [
   { name: "GraphQL", level: 80, category: "backend", icon: "graphql" },
   { name: "Java", level: 80, category: "backend", icon: "java" },
   { name: "Python", level: 90, category: "backend", icon: "python" },
+   { name: "SQL", level: 90, category: "tools", icon: "sql" },
+  { name: "MySQL", level: 95, category: "tools", icon: "mysql" },
 
   // Tools
   { name: "Git", level: 97, category: "tools", icon: "git" },
@@ -51,8 +53,8 @@ const skills = [
   { name: "Firebase", level: 95, category: "tools", icon: "firebase" },
   { name: "VS Code", level: 95, category: "tools", icon: "vscode" },
   { name: "Clerk", level: 90, category: "tools", icon: "cleark" },
-  { name: "SQL", level: 90, category: "tools", icon: "sql" },
-  { name: "MySQL", level: 95, category: "tools", icon: "mysql" },
+  
+ 
 ];
 
 const categories = [

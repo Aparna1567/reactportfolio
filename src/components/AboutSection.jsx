@@ -15,9 +15,9 @@ export const AboutSection = () => {
   ];
 
   const techStack = [
-    { category: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "Tailwind","Bootstarp", "Vue.js", "GSAP"] },
-    { category: "Backend", items: ["Node.js", "Express", "MongoDB", "Python", "RestAPI", "MySQL", "PostgreSQL", "Django"] },
-    { category: "Tools", items: ["AWS", "Docker", "Figma", "Github", "Jest", "Redux", "Shopify", "Firebase", "Jenkins", "Linux",] }
+    { category: "Frontend", items: ["React", "Next.js", "TypeScript", "JavaScript", "HTML", "Tailwind","Bootstarp","CSS3", "Vue.js", "GSAP","Material UI"] },
+    { category: "Backend", items: ["Node.js", "Express", "MongoDB", "Python", "RestAPI", "AWS","MySQL", "PostgreSQL", "Django","GraphQL"] },
+    { category: "Tools", items: [ "Docker", "Github", "Jest", "Redux", "Shopify", "Firebase", "Jenkins", "Linux","Figma","ZUSTAND"] }
   ];
 
   const features = ["Full-stack expertise", "Clean, maintainable code", "Performance optimization", "Agile methodology", "24/7 support", "Timely delivery"];
