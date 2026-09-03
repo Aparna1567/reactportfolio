@@ -26,7 +26,7 @@ const projects = [
     image: "/projects/food.png",
     video: "/projects/videos/converse-demo.mp4",
     tags: ["MERN","JWT","Stripe"],
-    demoUrl: "https://bitebuzz-frontend-42rk.onrender.com/",
+    demoUrl: "https://bitebuzz-frontend.vercel.app/",
     githubUrl: "https://github.com/Aparna1567/Bitebuzz",
     featured: true,
     accentColor: "from-blue-500 to-cyan-600",
